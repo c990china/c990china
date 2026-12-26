@@ -13,16 +13,45 @@
 
 ## 开源贡献 · Open-source contributions
 
-### 已合并 PR · Merged pull requests（共 8 个）
+### 已合并 PR（他人仓库，2026 年 12 月共 35 个）
 
-> 其中向他人仓库合并 5 个，自己维护的仓库合并 3 个。
+- [PDFCraftTool/pdfcraft #399](https://github.com/PDFCraftTool/pdfcraft/pull/399)
+- [PDFCraftTool/pdfcraft #400](https://github.com/PDFCraftTool/pdfcraft/pull/400)
+- [PDFCraftTool/pdfcraft #401](https://github.com/PDFCraftTool/pdfcraft/pull/401)
+- [PDFCraftTool/pdfcraft #403](https://github.com/PDFCraftTool/pdfcraft/pull/403)（home 线）
+- [PDFCraftTool/pdfcraft #404](https://github.com/PDFCraftTool/pdfcraft/pull/404)（home 线）
+- [fatihuzuntas/rattle-anything #35](https://github.com/fatihuzuntas/rattle-anything/pull/35)
+- [symfony-swoole/swoole-bundle #506](https://github.com/symfony-swoole/swoole-bundle/pull/506)
+- [typographtech/notimux #57](https://github.com/typographtech/notimux/pull/57)
+- [NEKOparapa/AiNiee #1129](https://github.com/NEKOparapa/AiNiee/pull/1129)
+- [Ammmae0x/asyncvet #88](https://github.com/Ammmae0x/asyncvet/pull/88)
+- [RakTikoo/epochmatch #11](https://github.com/RakTikoo/epochmatch/pull/11)
+- [crashed-pixels/django-dto-field #86](https://github.com/crashed-pixels/django-dto-field/pull/86)
+- [RakTikoo/tonight #6](https://github.com/RakTikoo/tonight/pull/6)
+- [RakTikoo/tonight #7](https://github.com/RakTikoo/tonight/pull/7)
+- [chardet/chardet #493](https://github.com/chardet/chardet/pull/493)
+- [study8677/architecture-copilot #72](https://github.com/study8677/architecture-copilot/pull/72)
+- [MatthiasValvekens/pyHanko #1000](https://github.com/MatthiasValvekens/pyHanko/pull/1000)
+- [Ade-Adeleke/judge-checker #69](https://github.com/Ade-Adeleke/judge-checker/pull/69)
+- [RakTikoo/fitslog #11](https://github.com/RakTikoo/fitslog/pull/11)
+- [RakTikoo/epochmatch #14](https://github.com/RakTikoo/epochmatch/pull/14)
+- [RakTikoo/fitspeek #7](https://github.com/RakTikoo/fitspeek/pull/7)
+- [RakTikoo/adifcheck #5](https://github.com/RakTikoo/adifcheck/pull/5)
+- [RakTikoo/blockrandom #6](https://github.com/RakTikoo/blockrandom/pull/6)
+- [FUNDSEARCHPRO/local-writing-studio #58](https://github.com/FUNDSEARCHPRO/local-writing-studio/pull/58)
+- [MathNya/umya-spreadsheet #474](https://github.com/MathNya/umya-spreadsheet/pull/474)
+- [OWASP/DockSec #297](https://github.com/OWASP/DockSec/pull/297)
+- [RakTikoo/ci-command-truth #11](https://github.com/RakTikoo/ci-command-truth/pull/11)
+- [RakTikoo/living-contract-diff #7](https://github.com/RakTikoo/living-contract-diff/pull/7)
+- [RakTikoo/dwccheck #4](https://github.com/RakTikoo/dwccheck/pull/4)
+- [RakTikoo/growthz #5](https://github.com/RakTikoo/growthz/pull/5)
+- [RakTikoo/egfr-batch #5](https://github.com/RakTikoo/egfr-batch/pull/5)
+- [RakTikoo/labunits #5](https://github.com/RakTikoo/labunits/pull/5)
+- [RakTikoo/safeharbor-check #6](https://github.com/RakTikoo/safeharbor-check/pull/6)
+- [RakTikoo/icslint #14](https://github.com/RakTikoo/icslint/pull/14)
+- [RakTikoo/bjd #5](https://github.com/RakTikoo/bjd/pull/5)
 
-- **[PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft)**：PR [#399](https://github.com/PDFCraftTool/pdfcraft/pull/399) — `fix(editor): scan every page when stepping through Find results`；PR [#400](https://github.com/PDFCraftTool/pdfcraft/pull/400) — `fix(studio): make the active document tab visible at a glance`；PR [#401](https://github.com/PDFCraftTool/pdfcraft/pull/401) — `feat(page-dimensions): add centimeters display unit`。
-- **[fatihuzuntas/rattle-anything](https://github.com/fatihuzuntas/rattle-anything)**：PR [#35](https://github.com/fatihuzuntas/rattle-anything/pull/35) — Cap boundary tuples at half of `--cases` so `--seed` matters。
-- **[symfony-swoole/swoole-bundle](https://github.com/symfony-swoole/swoole-bundle)**：PR [#506](https://github.com/symfony-swoole/swoole-bundle/pull/506) — `fix(docker): interpolate ${SWOOLE} in the cli target's cache refs`。
-- **[c990china/omni-md-toolkit](https://github.com/c990china/omni-md-toolkit)**（自有仓库）：PR [#1](https://github.com/c990china/omni-md-toolkit/pull/1) — 打包为 PyPI 包 omni-md-toolkit（v1.4.0）+ 42 个测试 + CI + 贡献模板。
-- **[c990china/srt-cn-translate](https://github.com/c990china/srt-cn-translate)**（自有仓库）：PR [#1](https://github.com/c990china/srt-cn-translate/pull/1) — 打包为 PyPI 包 srt-cn-translate（v1.1.0）+ 三处修复 + 测试/CI/贡献模板。
-- **[c990china/reader3-ai-assistant](https://github.com/c990china/reader3-ai-assistant)**（自有仓库）：PR [#1](https://github.com/c990china/reader3-ai-assistant/pull/1) — Reader3 AI Assistant 代码审查报告。
+另有未直接合入但被上游采纳的贡献：JuliusBrussee/caveman #699（修复被 3.2.0 采纳并署名 co-author，随 #1199 合入）；xsime Issue #83 / PR #84（官方 #88 接续，随 Windows 1.1.1 发布）；WorkDaddy PR #387 / Issue #388（已关闭未合并）。
 
 ### 其他贡献记录
 
